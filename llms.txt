@@ -1,4 +1,4 @@
-# Houston Car Detailing Texas
+# Houston Mobile Car Detailing Texas
 
 > Appointment-based mobile car detailing in Houston, Texas.
 
@@ -8,7 +8,7 @@
 - [Local service information](https://houstoncardetailingtexas.shop/#local-detailing): How mobile detailing works in Houston.
 
 ## Verified business facts
-- Business name: Houston Car Detailing Texas
+- Business name: Houston Mobile Car Detailing Texas
 - Primary service area: Houston, Texas
 - Telephone: +1 832-358-3048
 - Service: Appointment-based mobile car detailing
