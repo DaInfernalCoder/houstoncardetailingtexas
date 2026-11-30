@@ -1539,3 +1539,5 @@ h3 {
 html {
   overflow-x: clip;
 }
+
+picture{display:contents}

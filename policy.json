@@ -26,7 +26,7 @@
           },
           {
             "key": "Content-Security-Policy",
-            "value": "default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
+            "value": "default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self' data:; connect-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
           }
         ]
       }
@@ -63,6 +63,7 @@
     }
   ],
   "files": [
+    "/64b68c5543a9462a9315d039b1f998e3.txt",
     "/about/index.html",
     "/assets/fonts/archivo-black.ttf",
     "/assets/fonts/ibm-plex-mono-500.ttf",
@@ -72,10 +73,30 @@
     "/assets/fonts/manrope-600.ttf",
     "/assets/fonts/manrope-700.ttf",
     "/assets/logo.png",
+    "/assets/photos/hand-wash-1200.webp",
+    "/assets/photos/hand-wash-1800.webp",
+    "/assets/photos/hand-wash-480.webp",
+    "/assets/photos/hand-wash-800.webp",
     "/assets/photos/hand-wash.webp",
+    "/assets/photos/hero-chrome-detail-1200.webp",
+    "/assets/photos/hero-chrome-detail-1920.webp",
+    "/assets/photos/hero-chrome-detail-480.webp",
+    "/assets/photos/hero-chrome-detail-800.webp",
     "/assets/photos/hero-chrome-detail.webp",
+    "/assets/photos/interior-care-1200.webp",
+    "/assets/photos/interior-care-1600.webp",
+    "/assets/photos/interior-care-480.webp",
+    "/assets/photos/interior-care-800.webp",
     "/assets/photos/interior-care.webp",
+    "/assets/photos/panel-reflection-1200.webp",
+    "/assets/photos/panel-reflection-1920.webp",
+    "/assets/photos/panel-reflection-480.webp",
+    "/assets/photos/panel-reflection-800.webp",
     "/assets/photos/panel-reflection.webp",
+    "/assets/photos/wheel-rinse-1200.webp",
+    "/assets/photos/wheel-rinse-1600.webp",
+    "/assets/photos/wheel-rinse-480.webp",
+    "/assets/photos/wheel-rinse-800.webp",
     "/assets/photos/wheel-rinse.webp",
     "/blog/exterior-detail-wash-decontaminate-protect/index.html",
     "/blog/index.html",
