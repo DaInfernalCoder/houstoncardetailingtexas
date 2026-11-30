@@ -1,5 +1,37 @@
 {
-  "config": {},
+  "config": {
+    "headers": [
+      {
+        "source": "/(.*)",
+        "headers": [
+          {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "Permissions-Policy",
+            "value": "camera=(), microphone=(), geolocation=()"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self' data:; connect-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
+          }
+        ]
+      }
+    ]
+  },
   "domains": [
     {
       "name": "www.houstoncardetailingtexas.shop",
@@ -45,12 +77,20 @@
     "/assets/photos/interior-care.webp",
     "/assets/photos/panel-reflection.webp",
     "/assets/photos/wheel-rinse.webp",
+    "/blog/exterior-detail-wash-decontaminate-protect/index.html",
+    "/blog/index.html",
+    "/blog/texas-heat-and-your-car-interior/index.html",
+    "/blog/your-first-mobile-detail-checklist/index.html",
     "/contact/index.html",
+    "/faq/index.html",
     "/favicon.png",
+    "/gallery/index.html",
     "/index.html",
     "/llms.txt",
+    "/locations/index.html",
     "/portfolio-components.css",
     "/portfolio-components.js",
+    "/reviews/index.html",
     "/robots.txt",
     "/script.js",
     "/seo-pages.css",
